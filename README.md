@@ -113,17 +113,7 @@ The exact generated wording will vary between runs because the model generates t
 
 The router returns a validated structured result. `RunnableBranch` selects the Tech Writer when the category is `Tech`; otherwise it selects the General Writer. Both writer prompts receive the user's language and are instructed to produce 2–4 short paragraphs with a thoughtful closing.
 
-## Demo video (2–3 minutes)
 
-Record your screen using OBS, Zoom recording, or the built-in screen recorder. Suggested timeline:
-
-- **0:00–0:20** — Introduce the project and show the architecture in this README.
-- **0:20–0:45** — Show `app.py`, highlighting the router, the two writer prompts, and `RunnableBranch`.
-- **0:45–1:20** — Run the app with `AI in Healthcare` and `English`. Show the Tech classification, Tech Writer handover, and generated post.
-- **1:20–1:55** — Run it again with `Remote Work Productivity` and `Bengali`. Show the General classification, General Writer handover, and Bengali post.
-- **1:55–2:20** — Briefly explain that the language is passed to whichever writer is selected and that output is generated dynamically.
-
-Keep your API key and `.env` file out of the recording.
 
 ## Troubleshooting
 
